@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">SpeedCam GPS</string>
+    <string name="permission_camera_title">Cần quyền Máy ảnh &amp; GPS</string>
+    <string name="permission_camera_desc">Ứng dụng cần quyền truy cập Camera để chụp ảnh và Vị trí GPS để hiển thị tọa độ, bản đồ và địa chỉ tự động lên ảnh.</string>
+    <string name="permission_grant_button">Cấp quyền ngay</string>
+    <string name="permission_camera_only_button">Chỉ dùng Camera (nhập tay GPS)</string>
+    <string name="capture_photo_desc">Chụp ảnh</string>
+    <string name="open_gallery_desc">Mở thư viện ảnh đã chụp</string>
+    <string name="edit_overlay_desc">Chỉnh sửa thông số</string>
+    <string name="toggle_flash_desc">Đèn flash</string>
+    <string name="refresh_map_desc">Tải lại bản đồ</string>
+    <string name="drag_mode_desc">Di chuyển tâm ngắm</string>
+    <string name="tab_telemetry">Tốc độ &amp; KC</string>
+    <string name="tab_info">Thông tin &amp; GPS</string>
+    <string name="tab_display">Bản đồ &amp; HUD</string>
+    <string name="photo_saved_toast">Đã lưu ảnh vào Thư viện</string>
+    <string name="photo_save_error">Không thể lưu ảnh</string>
+</resources>

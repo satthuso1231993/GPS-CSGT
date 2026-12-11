@@ -1,0 +1,6 @@
+{
+  "name": "SpeedCam GPS",
+  "description": "Camera GPS chuyên dụng với hiển thị tốc độ LED đỏ, khoảng cách, tâm ngắm laser, bản đồ vị trí và thông tin thời gian thực có thể tùy chỉnh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
